@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quant Reporting — Automated Insights, Human Clarity</title>
+  <meta name="description" content="Dedicated AI insights for agencies. No logins. No dashboards. Just weekly, branded insight that explains what matters." />
+  <style>
+    :root{
+      /* Brand colors from guidelines */
+      --navy:#1F2A44;       /* Deep Navy */
+      --steel:#5A7CA5;      /* Steel Blue */
+      --silver:#C0C0C0;     /* Silver */
+      --teal:#4FD1C5;       /* Teal accent */
+      --ink:#0f172a;
+      --bg:#ffffff;
+      --muted:#f4f6fa;
+      --radius:14px;
+      --shadow:0 10px 30px rgba(31,42,68,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial; line-height:1.5}
+    a{color:var(--steel);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid #eef1f6;z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
+    .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--steel),var(--teal));box-shadow:var(--shadow)}
+    .cta-btn{display:inline-block;background:var(--navy);color:white;padding:10px 16px;border-radius:999px;border:1px solid transparent;font-weight:700}
+    .cta-btn:hover{opacity:.92}
+    .hero{padding:84px 0 56px;background:radial-gradient(800px 300px at 10% -10%,#eaf3ff 0%,transparent 60%),radial-gradient(800px 300px at 90% -20%,#eafffb 0%,transparent 60%)}
+    .hero .eyebrow{color:var(--steel);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem}
+    .hero h1{font-size: clamp(28px,5vw,48px);line-height:1.1;margin:12px 0 16px;color:var(--navy)}
+    .hero p{max-width:760px;font-size: clamp(16px,2.2vw,19px);opacity:.9}
+    .pill{display:inline-flex;gap:10px;align-items:center;border:1px solid #e6ebf3;background:white;padding:10px 14px;border-radius:999px;font-weight:600;box-shadow:var(--shadow);margin-top:18px}
+    section{padding:56px 0}
+    .card{background:white;border:1px solid #edf1f6;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+    .h2{font-size: clamp(22px,3.5vw,30px);color:var(--navy);margin:0 0 14px}
+    .lead{opacity:.9}
+    .why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .why .item{background:var(--muted);border:1px solid #e6ebf3;border-radius:14px;padding:18px}
+    .why .item h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+    table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:14px;border:1px solid #e6ebf3}
+    thead th{background:#f7f9fc;color:#334155;font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding:12px 14px;text-align:left;border-bottom:1px solid #e6ebf3}
+    td{padding:12px 14px;border-bottom:1px solid #eef2f7}
+    tr:last-child td{border-bottom:none}
+    .pricing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .plan{position:relative;display:flex;flex-direction:column;gap:12px}
+    .price{font-weight:900;font-size:26px;color:var(--navy)}
+    .muted{color:#64748b}
+    .badge{position:absolute;top:14px;right:14px;background:var(--teal);color:#013b3b;font-weight:800;font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid #96efe6}
+    .band{background:linear-gradient(90deg,var(--navy),#152039);color:white;border-radius:16px;padding:24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
+    .band .sub{opacity:.9}
+    .band .btn-alt{background:white;color:var(--navy);border-radius:999px;padding:10px 16px;font-weight:800;border:0}
+    footer{padding:40px 0;color:#6b7280;border-top:1px solid #eef1f6}
+    @media (max-width:900px){
+      .why{grid-template-columns:1fr}
+      .pricing{grid-template-columns:1fr}
+    }
+  </style>
+
+  <!-- Zapier Interfaces script -->
+  <script async type="module" src="https://interfaces.zapier.com/assets/web-components/zapier-interfaces/zapier-interfaces.esm.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <span>Quant Reporting</span>
+    </div>
+    <nav>
+      <a class="cta-btn" href="#contact">Talk to Sales</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Automated insights. Human clarity.</div>
+      <h1>Your data. Your accounts. Your clients. Always.</h1>
+      <p class="lead">We deliver client-specific, actionable insights for forward-thinking agencies. Each client gets a dedicated AI engine—private, personalized, and future-proof reporting that goes beyond dashboards. No logins. No dashboards. Just insights.</p>
+      <div class="pill">
+        <span>⚡ Dedicated AI per client</span>
+        <span>🔒 No platform logins</span>
+        <span>📈 Weekly branded insight</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WE WIN -->
+  <section>
+    <div class="container">
+      <h2 class="h2">Why Quant Reporting wins</h2>
+      <div class="why">
+        <div class="item"><h3>Security first</h3><p>No platform logins required; insights arrive without exposing credentials.</p></div>
+        <div class="item"><h3>Personalized</h3><p>Every client has their own AI engine tuned to goals, KPIs, and tone.</p></div>
+        <div class="item"><h3>Clarity over clutter</h3><p>No dashboards to learn—just weekly, branded insight with recommendations.</p></div>
+        <div class="item"><h3>Built for agencies</h3><p>Scales to dozens of client accounts without sacrificing quality.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section>
+    <div class="container card">
+      <h2 class="h2">Our mission</h2>
+      <p class="lead">Automated insights. Human clarity.<br/>We deliver client-specific, actionable insights for agencies, powered by one AI per client.</p>
+    </div>
+  </section>
+
+  <!-- COMPETITIVE TABLE -->
+  <section>
+    <div class="container">
+      <h2 class="h2">Competitive snapshot</h2>
+      <div class="card">
+        <table aria-label="Competitive analysis">
+          <thead>
+            <tr>
+              <th>Platform</th><th>Monthly Price (CAD)</th><th>Accounts</th><th>Multi-Platform</th><th>Provides Insights</th><th>Personalized</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Spotter AI</td><td>$49</td><td>1</td><td>No (YouTube only)</td><td>Partial</td><td>No</td></tr>
+            <tr><td>TubeBuddy (Legend)</td><td>$49</td><td>1</td><td>No (YouTube only)</td><td>No</td><td>No</td></tr>
+            <tr><td>vidIQ Boost+</td><td>$415</td><td>1</td><td>No (YouTube only)</td><td>Yes</td><td>Limited</td></tr>
+            <tr><td>Hootsuite Pro</td><td>$149</td><td>10</td><td>Yes</td><td>No</td><td>No</td></tr>
+            <tr><td>Hootsuite Team</td><td>$249</td><td>20</td><td>Yes</td><td>No</td><td>No</td></tr>
+            <tr><td>Hootsuite Enterprise</td><td>$1333</td><td>50</td><td>Yes</td><td>No</td><td>No</td></tr>
+            <tr><td><strong>Quant Reporting</strong></td><td><strong>$2500</strong></td><td><strong>10</strong></td><td><strong>Yes</strong></td><td><strong>Yes</strong></td><td><strong>Yes</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="margin-top:10px">Source: Quant Reporting deck.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="container">
+      <h2 class="h2">Pricing</h2>
+      <div class="pricing">
+        <div class="card plan">
+          <div class="badge">Popular</div>
+          <h3>Starter</h3>
+          <div class="price">$2,500 / month</div>
+          <ul class="muted">
+            <li>One-time setup: $10,000</li>
+            <li>Up to 10 accounts</li>
+            <li>Weekly insight (1/client)</li>
+            <li>1 recommendation included</li>
+            <li>Branded reporting</li>
+            <li>Dedicated AI per client</li>
+            <li>Trial: 2 weeks for 1 account</li>
+            <li>Support: Email only</li>
+            <li>Client swap: $1,000 (1/mo)</li>
+            <li>Platform updates: $500</li>
+          </ul>
+        </div>
+        <div class="card plan">
+          <h3>Growth</h3>
+          <div class="price">$4,000 / month</div>
+          <ul class="muted">
+            <li>One-time setup: $15,000</li>
+            <li>Up to 20 accounts</li>
+            <li>Weekly insight (1/client)</li>
+            <li>1–2 recommendations included</li>
+            <li>Branded reporting</li>
+            <li>Dedicated AI per client</li>
+            <li>Trial: 2 weeks for 1 account</li>
+            <li>Email + monthly call</li>
+            <li>Priority response (72 hrs)</li>
+          </ul>
+        </div>
+        <div class="card plan">
+          <h3>Enterprise</h3>
+          <div class="price">$5,000+ / month</div>
+          <ul class="muted">
+            <li>One-time setup: $20,000</li>
+            <li>Up to 40 accounts (customizable)</li>
+            <li>Weekly insight (1/client)</li>
+            <li>2+ recommendations included</li>
+            <li>Fully branded reporting</li>
+            <li>Fully customized AI per client</li>
+            <li>Trial: 2 weeks for 1 account</li>
+            <li>Priority email + calls</li>
+            <li>Dedicated success manager</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:10px">Intro offer: $1,875/month for first 3 months on Starter; then $2,500/month thereafter.</p>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section>
+    <div class="container">
+      <div class="band">
+        <div>
+          <div style="font-weight:900;font-size:22px">Ready to see it in action?</div>
+          <div class="sub">Get a free 2-week trial for one client after onboarding.</div>
+        </div>
+        <button class="btn-alt" id="openChat">Chat with us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container card">
+      <h2 class="h2">Contact</h2>
+      <p>Questions about onboarding, security, or scale? Start a chat or email <a href="mailto:hello@quantreporting.com">hello@quantreporting.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div>© <span id="y"></span> Quant Reporting. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Zapier chatbot embed -->
+<zapier-interfaces-chatbot-embed 
+  id="qr-zapier-chat"
+  is-popup="true"
+  chatbot-id="cmeq22ouf000s13oblsa3ynzm">
+</zapier-interfaces-chatbot-embed>
+
+<script>
+  // Year
+  document.getElementById('y').textContent = new Date().getFullYear();
+  // Open popup from custom button
+  document.getElementById('openChat')?.addEventListener('click', () => {
+    const el = document.getElementById('qr-zapier-chat');
+    if (el && typeof el.open === 'function') el.open();
+  });
+</script>
+
+</body>
+</html>
